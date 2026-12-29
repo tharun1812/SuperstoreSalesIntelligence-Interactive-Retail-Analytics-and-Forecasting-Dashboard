@@ -1,0 +1,3 @@
+# Normalise line endings so tests compare identical text on every OS.
+* text=auto eol=lf
+*.png binary

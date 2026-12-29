@@ -1,0 +1,163 @@
+{
+  "raw": {
+    "rows_raw": 10800,
+    "rows_orders": 9994,
+    "rows_dropped": 806,
+    "encoding": "utf-8",
+    "postal_padded": 438,
+    "postal_missing": 11,
+    "postal_missing_places": [
+      "Burlington, Vermont"
+    ],
+    "date_min": "2015-01-03",
+    "date_max": "2018-12-30",
+    "months": 48,
+    "orders": 5009,
+    "customers": 793,
+    "products": 1862,
+    "sales": 2297200.8603,
+    "profit": 286397.0217,
+    "margin": 0.124672,
+    "avg_discount": 0.156203,
+    "loss_share": 0.204034,
+    "yoy_year": 2018,
+    "yoy_sales": 0.205007,
+    "yoy_profit": 0.143311,
+    "fc_seasonal": "add",
+    "fc_validation_mape": {
+      "add": 22.196768,
+      "mul": 30.602953
+    },
+    "fc_mape": 24.889325,
+    "fc_baseline_mape": 24.518886,
+    "fc_beats_baseline": false,
+    "fc_interval_level": 0.95,
+    "fc_forecast": {
+      "2019-01": {
+        "mean": 46317.94,
+        "lower": 0.0,
+        "upper": 98805.71
+      },
+      "2019-02": {
+        "mean": 27515.23,
+        "lower": 0.0,
+        "upper": 80776.05
+      },
+      "2019-03": {
+        "mean": 64698.15,
+        "lower": 10666.3,
+        "upper": 118730.01
+      },
+      "2019-04": {
+        "mean": 45514.53,
+        "lower": 0.0,
+        "upper": 100315.55
+      },
+      "2019-05": {
+        "mean": 56112.87,
+        "lower": 544.43,
+        "upper": 111681.31
+      },
+      "2019-06": {
+        "mean": 60250.77,
+        "lower": 3916.54,
+        "upper": 116585.01
+      }
+    },
+    "anomaly_count": 1,
+    "anomaly_months": [
+      "Feb 2015"
+    ],
+    "discount_bins": [
+      {
+        "discount_bin": "0%",
+        "lines": 4798,
+        "sales": 1087908.47,
+        "profit": 320987.6032,
+        "margin": 0.2951
+      },
+      {
+        "discount_bin": "1-10%",
+        "lines": 94,
+        "sales": 54369.351,
+        "profit": 9029.177,
+        "margin": 0.1661
+      },
+      {
+        "discount_bin": "11-20%",
+        "lines": 3709,
+        "sales": 792152.8895,
+        "profit": 91756.2975,
+        "margin": 0.1158
+      },
+      {
+        "discount_bin": "21-30%",
+        "lines": 227,
+        "sales": 103226.655,
+        "profit": -10369.2774,
+        "margin": -0.1005
+      },
+      {
+        "discount_bin": "31%+",
+        "lines": 1166,
+        "sales": 259543.4948,
+        "profit": -125006.7786,
+        "margin": -0.4816
+      }
+    ],
+    "whatif_cap": 0.2,
+    "whatif_lines_above": 1393,
+    "whatif_current_profit": 286397.0217,
+    "whatif_estimated_profit": 490086.897952,
+    "whatif_change": 203689.876252,
+    "insights": [
+      "Tables is the weakest sub-category: it lost $17,725 on $206,966 of sales (margin -8.6%).",
+      "20.4% of sales revenue came from order lines sold at a loss (18.7% of all lines).",
+      "The strongest month was November 2018 with $118,448 in sales.",
+      "The 5,009 orders are worth $459 on average, with 2.0 lines per order.",
+      "Lines discounted by more than 20% earned a margin of -37.3%, against 29.5% for undiscounted lines.",
+      "West has the highest profit margin (14.9%) and Central the lowest (7.9%)."
+    ]
+  },
+  "text": {
+    "rows_raw": "10,800",
+    "rows_orders": "9,994",
+    "rows_dropped": "806",
+    "encoding": "utf-8",
+    "postal_padded": "438",
+    "postal_missing": "11",
+    "postal_missing_places": "Burlington, Vermont",
+    "date_min": "2015-01-03",
+    "date_max": "2018-12-30",
+    "months": "48",
+    "orders": "5,009",
+    "customers": "793",
+    "products": "1,862",
+    "sales": "$2,297,201",
+    "profit": "$286,397",
+    "margin": "12.5%",
+    "avg_discount": "15.6%",
+    "loss_share": "20.4%",
+    "yoy_year": "2018",
+    "yoy_sales": "+20.5%",
+    "yoy_profit": "+14.3%",
+    "fc_seasonal": "additive",
+    "fc_validation": "additive 22.2%, multiplicative 30.6%",
+    "fc_mape": "24.9%",
+    "fc_baseline_mape": "24.5%",
+    "fc_verdict": "does not beat",
+    "fc_interval": "95%",
+    "fc_table": "| Jan 2019 | $46,318 | $0 | $98,806 |\n| Feb 2019 | $27,515 | $0 | $80,776 |\n| Mar 2019 | $64,698 | $10,666 | $118,730 |\n| Apr 2019 | $45,515 | $0 | $100,316 |\n| May 2019 | $56,113 | $544 | $111,681 |\n| Jun 2019 | $60,251 | $3,917 | $116,585 |",
+    "discount_table": "| 0% | 4,798 | $1,087,908 | $320,988 | 29.5% |\n| 1-10% | 94 | $54,369 | $9,029 | 16.6% |\n| 11-20% | 3,709 | $792,153 | $91,756 | 11.6% |\n| 21-30% | 227 | $103,227 | -$10,369 | -10.0% |\n| 31%+ | 1,166 | $259,543 | -$125,007 | -48.2% |",
+    "fc_clipped": "3",
+    "fc_horizon": "6",
+    "anomaly_count": "1",
+    "anomaly_table": "| Feb 2015 | $4,520 | $14,452 | -6.1 |",
+    "whatif_cap": "20%",
+    "whatif_lines_above": "1,393",
+    "whatif_current": "$286,397",
+    "whatif_estimated": "$490,087",
+    "whatif_change": "+$203,690",
+    "insights": "- Tables is the weakest sub-category: it lost $17,725 on $206,966 of sales (margin -8.6%).\n- 20.4% of sales revenue came from order lines sold at a loss (18.7% of all lines).\n- The strongest month was November 2018 with $118,448 in sales.\n- The 5,009 orders are worth $459 on average, with 2.0 lines per order.\n- Lines discounted by more than 20% earned a margin of -37.3%, against 29.5% for undiscounted lines.\n- West has the highest profit margin (14.9%) and Central the lowest (7.9%)."
+  }
+}

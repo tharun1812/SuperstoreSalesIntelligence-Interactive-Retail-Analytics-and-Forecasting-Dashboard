@@ -1,7 +1,4 @@
 # Superstore sales dashboard: KPIs, forecast, anomalies and a discount what-if
-
-[![CI](https://github.com/tharun1812/Superstore-Sales-Streamlit-Dashboard-Forecasting-Anomalies/actions/workflows/ci.yml/badge.svg)](https://github.com/tharun1812/Superstore-Sales-Streamlit-Dashboard-Forecasting-Anomalies/actions/workflows/ci.yml)
-
 <!-- Generated from docs/README.template.md and reports/facts.json by `python -m dashboard report`. Edit the template, not this file. -->
 
 A retail manager looking at the Sample Superstore orders wants more than bar charts: where is
